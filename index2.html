@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <div class="navbar">
+    <a href="index2.html">Home</a>
+    <a href="index.html">About Coding</a>
+</div>
+
+<head>
+    <title>Learn Coding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to My Coding Website</h1>
+        <h2>Languages I Want to Learn</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+        </ul>
+
+        <h2>Useful Resources</h2>
+        <ul>
+            <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
+            <li><a href="https://www.freecodecamp.org" target="_blank">freeCodeCamp</a></li>
+            <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></li>
+        </ul>
+
+        <h3>Keep Practicing Every Day!</h3>
+        <h3>Keep Practicing Every Day!</h3>
+
+<button id="learnBtn">Click Me!</button>
+<p id="clickMessage"></p>
+
+    </div>
+    <script>
+    // Get the button and paragraph elements
+    const button = document.getElementById("learnBtn");
+    const message = document.getElementById("clickMessage");
+
+    let clickCount = 0; // counter
+
+    // Add a click event to the button
+    button.addEventListener("click", function() {
+        clickCount++;
+        message.textContent = `You have clicked ${clickCount} times! Keep learning!`;
+        // Change background color dynamically
+        if (clickCount % 2 === 0) {
+            document.body.style.backgroundColor = "#fffacd"; // yellow
+        } else {
+            document.body.style.backgroundColor = "#f0e68c"; // khaki
+        }
+    });
+</script>
+<a href="index.html" class="nav-link">Go to index</a>
+<script src="script.js"></script>
+
+</body>
+
+
+</html>
